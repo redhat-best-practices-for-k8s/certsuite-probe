@@ -19,7 +19,7 @@ RUN \
 	git checkout v4.9.5 \
 	&& make
 
-FROM registry.access.redhat.com/ubi9/ubi:1797411420
+FROM registry.access.redhat.com/ubi9/ubi:1797914197
 
 ARG TESTSSL_VERSION=v3.2.5
 # hadolint ignore=DL3041
